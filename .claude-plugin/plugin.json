@@ -1,0 +1,8 @@
+{
+  "name": "secretsentry",
+  "description": "Blocks Claude from writing an API key, token, or private key into a file — a PreToolUse hook that scans each edit and denies it if it would leak a secret.",
+  "version": "0.1.0",
+  "author": { "name": "Luca" },
+  "homepage": "https://github.com/velutinous/secretsentry",
+  "keywords": ["security", "secrets", "api-keys", "hooks", "pre-commit", "developer-tools"]
+}

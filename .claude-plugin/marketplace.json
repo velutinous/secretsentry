@@ -1,0 +1,12 @@
+{
+  "name": "velutinous",
+  "description": "Luca's Claude Code plugins. secretsentry blocks Claude from writing a secret into a file.",
+  "owner": { "name": "Luca" },
+  "plugins": [
+    {
+      "name": "secretsentry",
+      "source": "./",
+      "description": "A PreToolUse hook that denies any edit which would write an API key, token, or private key."
+    }
+  ]
+}

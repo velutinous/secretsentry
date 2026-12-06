@@ -1,0 +1,15 @@
+{
+  "name": "@velutinous/secretsentry",
+  "version": "0.1.0",
+  "description": "Blocks Claude (or a commit) from writing an API key, token, or private key — a Claude Code hook + CLI.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Luca",
+  "homepage": "https://github.com/velutinous/secretsentry",
+  "repository": { "type": "git", "url": "https://github.com/velutinous/secretsentry.git" },
+  "bin": { "secretsentry": "scripts/secretsentry.mjs" },
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["claude-code", "plugin", "hook", "security", "secrets", "api-keys"],
+  "files": ["lib", "scripts", "hooks", "commands", ".claude-plugin"]
+}
