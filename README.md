@@ -11,9 +11,11 @@ A Claude Code **hook** that stops a secret from ever being written to a file. Be
 ## Install
 
 ```
-/plugin marketplace add velutinous/secretsentry
+/plugin marketplace add velutinous/claude-plugins
 /plugin install secretsentry@velutinous
 ```
+
+The first line adds [one marketplace](https://github.com/velutinous/claude-plugins) that holds all of my Claude Code plugins; you only need it once.
 
 Active immediately — the hook runs on every edit, in every session.
 
@@ -50,10 +52,11 @@ Secrets in test fixtures are legitimate. Two ways to allow them:
 The bundled CLI is a standalone pre-commit / CI gate (exit 1 on a blocking secret):
 
 ```
-secretsentry --staged        # scan git-staged files
-secretsentry src/**/*.js      # scan specific files
-/scan                         # the slash command (scans staged files)
+npx -y github:velutinous/secretsentry --staged        # scan git-staged files
+npx -y github:velutinous/secretsentry src/**/*.js      # scan specific files
 ```
+
+Inside Claude Code the same scan is the `/secretsentry:scan` command. With no files named it scans what is staged. A plugin's command carries the plugin's name as a prefix; typing `/scan` finds it in the menu.
 
 ## What it is not
 
